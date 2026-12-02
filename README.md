@@ -1,5 +1,7 @@
 # risk-file-linter (`rfl`)
 
+[![ci](https://github.com/andrew-myers-collab/risk-file-linter/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/risk-file-linter/actions/workflows/ci.yml)
+
 ## Problem
 In a risk management file, the chain hazard -> risk control -> requirement -> verification test breaks
 quietly. A control has no requirement, a requirement has no test, a failed test sits behind a control that
