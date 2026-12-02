@@ -1,0 +1,21 @@
+test_id,title,result,date,report_ref
+TST-001,Surface temperature test,pass,2026-01-12,VR-DEMO-001
+TST-002,Label review,pass,2026-01-12,VR-DEMO-002
+TST-003,Vent pressure test,pass,2026-01-13,VR-DEMO-003
+TST-004,Charger current test,fail,2026-01-13,VR-DEMO-004
+TST-005,Watchdog fault injection,not_run,,
+TST-006,Seam radius check,pass,2026-01-14,VR-DEMO-006
+TST-007,Auto-off timer test,pass,2026-01-14,VR-DEMO-007
+TST-008,Charge cycle test,pass,2026-01-15,VR-DEMO-008
+TST-009,Button pull test,pass,2026-01-15,VR-DEMO-009
+TST-010,Instructions review,pass,2026-01-16,VR-DEMO-010
+TST-011,Drop test 1.2 m,pass,2026-01-16,VR-DEMO-011
+TST-012,Heat shield inspection after drop,pass,,VR-DEMO-012
+TST-013,Insulation check,pass,2026-01-19,VR-DEMO-013
+TST-014,Cable bend test,pass,2026-01-19,VR-DEMO-014
+TST-015,Alarm trip test,pass,2026-01-20,VR-DEMO-015
+TST-016,Alarm sound level test,pass,2026-01-20,VR-DEMO-016
+TST-017,Alarm sound level retest,pass,2026-01-21,VR-DEMO-017
+TST-018,Quick guide review,pass,2026-01-21,VR-DEMO-018
+TST-019,Strap color check,pass,2026-01-22,VR-DEMO-019
+TST-020,Case color check,pass,2026-01-22,VR-DEMO-020

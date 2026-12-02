@@ -1,0 +1,13 @@
+hazard_id,hazard,hazardous_situation,harm,severity,probability,control_ids,residual_severity,residual_probability,benefit_risk_ref
+HAZ-001,Surface heat,User holds the DEMO warmer above 48 C for 10 min,Minor burn,3,3,RC-001;RC-002,3,1,
+HAZ-002,Battery swelling,Cell swells after many charge cycles,Skin irritation,2,3,RC-003,2,1,
+HAZ-003,Battery overheat,Cell overheats in a closed coat pocket,Serious burn,4,3,,,,
+HAZ-004,Charger fault,Charger supplies too much current to the cell,Minor burn,3,2,RC-004,3,1,
+HAZ-005,Sharp edge,User touches the case seam,Small cut,2,2,RC-006,2,1,
+HAZ-006,Heater stays on,Control circuit fails in the on state while the user sleeps,Deep burn,4,4,RC-005,4,3,
+HAZ-007,Loose button,Button cap comes off and pinches a finger,Minor pinch,1,1,RC-009,1,2,
+HAZ-008,Use on numb skin,User with reduced skin feeling uses the warmer for hours,Serious burn,4,3,RC-010,3,1,
+HAZ-009,Case crack,Dropped warmer exposes the heater element,Burn,3,4,RC-011; RC-099,3,2,BR-DEMO-01
+HAZ-010,Strap material,Strap material touches skin for a long time,Mild rash,1,2,RC-008,1,1,
+HAZ-011,Electric shock,Damaged charge cable exposes a wire,Electric shock,5,1,RC-012,5,1,BR-DEMO-02
+HAZ-012,Long high mode,User keeps the high mode on for a long time,Skin redness,2,4,RC-013;RC-014,2,3,BR-DEMO-03

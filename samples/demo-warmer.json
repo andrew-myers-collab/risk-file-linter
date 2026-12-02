@@ -1,0 +1,573 @@
+{
+  "hazards": [
+    {
+      "hazard_id": "HAZ-001",
+      "hazard": "Surface heat",
+      "hazardous_situation": "User holds the DEMO warmer above 48 C for 10 min",
+      "harm": "Minor burn",
+      "severity": 3,
+      "probability": 3,
+      "control_ids": [
+        "RC-001",
+        "RC-002"
+      ],
+      "residual_severity": 3,
+      "residual_probability": 1,
+      "benefit_risk_ref": ""
+    },
+    {
+      "hazard_id": "HAZ-002",
+      "hazard": "Battery swelling",
+      "hazardous_situation": "Cell swells after many charge cycles",
+      "harm": "Skin irritation",
+      "severity": 2,
+      "probability": 3,
+      "control_ids": [
+        "RC-003"
+      ],
+      "residual_severity": 2,
+      "residual_probability": 1,
+      "benefit_risk_ref": ""
+    },
+    {
+      "hazard_id": "HAZ-003",
+      "hazard": "Battery overheat",
+      "hazardous_situation": "Cell overheats in a closed coat pocket",
+      "harm": "Serious burn",
+      "severity": 4,
+      "probability": 3,
+      "control_ids": [],
+      "residual_severity": null,
+      "residual_probability": null,
+      "benefit_risk_ref": ""
+    },
+    {
+      "hazard_id": "HAZ-004",
+      "hazard": "Charger fault",
+      "hazardous_situation": "Charger supplies too much current to the cell",
+      "harm": "Minor burn",
+      "severity": 3,
+      "probability": 2,
+      "control_ids": [
+        "RC-004"
+      ],
+      "residual_severity": 3,
+      "residual_probability": 1,
+      "benefit_risk_ref": ""
+    },
+    {
+      "hazard_id": "HAZ-005",
+      "hazard": "Sharp edge",
+      "hazardous_situation": "User touches the case seam",
+      "harm": "Small cut",
+      "severity": 2,
+      "probability": 2,
+      "control_ids": [
+        "RC-006"
+      ],
+      "residual_severity": 2,
+      "residual_probability": 1,
+      "benefit_risk_ref": ""
+    },
+    {
+      "hazard_id": "HAZ-006",
+      "hazard": "Heater stays on",
+      "hazardous_situation": "Control circuit fails in the on state while the user sleeps",
+      "harm": "Deep burn",
+      "severity": 4,
+      "probability": 4,
+      "control_ids": [
+        "RC-005"
+      ],
+      "residual_severity": 4,
+      "residual_probability": 3,
+      "benefit_risk_ref": ""
+    },
+    {
+      "hazard_id": "HAZ-007",
+      "hazard": "Loose button",
+      "hazardous_situation": "Button cap comes off and pinches a finger",
+      "harm": "Minor pinch",
+      "severity": 1,
+      "probability": 1,
+      "control_ids": [
+        "RC-009"
+      ],
+      "residual_severity": 1,
+      "residual_probability": 2,
+      "benefit_risk_ref": ""
+    },
+    {
+      "hazard_id": "HAZ-008",
+      "hazard": "Use on numb skin",
+      "hazardous_situation": "User with reduced skin feeling uses the warmer for hours",
+      "harm": "Serious burn",
+      "severity": 4,
+      "probability": 3,
+      "control_ids": [
+        "RC-010"
+      ],
+      "residual_severity": 3,
+      "residual_probability": 1,
+      "benefit_risk_ref": ""
+    },
+    {
+      "hazard_id": "HAZ-009",
+      "hazard": "Case crack",
+      "hazardous_situation": "Dropped warmer exposes the heater element",
+      "harm": "Burn",
+      "severity": 3,
+      "probability": 4,
+      "control_ids": [
+        "RC-011",
+        "RC-099"
+      ],
+      "residual_severity": 3,
+      "residual_probability": 2,
+      "benefit_risk_ref": "BR-DEMO-01"
+    },
+    {
+      "hazard_id": "HAZ-010",
+      "hazard": "Strap material",
+      "hazardous_situation": "Strap material touches skin for a long time",
+      "harm": "Mild rash",
+      "severity": 1,
+      "probability": 2,
+      "control_ids": [
+        "RC-008"
+      ],
+      "residual_severity": 1,
+      "residual_probability": 1,
+      "benefit_risk_ref": ""
+    },
+    {
+      "hazard_id": "HAZ-011",
+      "hazard": "Electric shock",
+      "hazardous_situation": "Damaged charge cable exposes a wire",
+      "harm": "Electric shock",
+      "severity": 5,
+      "probability": 1,
+      "control_ids": [
+        "RC-012"
+      ],
+      "residual_severity": 5,
+      "residual_probability": 1,
+      "benefit_risk_ref": "BR-DEMO-02"
+    },
+    {
+      "hazard_id": "HAZ-012",
+      "hazard": "Long high mode",
+      "hazardous_situation": "User keeps the high mode on for a long time",
+      "harm": "Skin redness",
+      "severity": 2,
+      "probability": 4,
+      "control_ids": [
+        "RC-013",
+        "RC-014"
+      ],
+      "residual_severity": 2,
+      "residual_probability": 3,
+      "benefit_risk_ref": "BR-DEMO-03"
+    }
+  ],
+  "controls": [
+    {
+      "control_id": "RC-001",
+      "description": "Thermostat limits the surface to 44 C",
+      "option": "design",
+      "requirement_ids": [
+        "REQ-001"
+      ],
+      "implemented": "Y"
+    },
+    {
+      "control_id": "RC-002",
+      "description": "Label tells the user to move the warmer every 10 min",
+      "option": "information",
+      "requirement_ids": [
+        "REQ-002"
+      ],
+      "implemented": "Y"
+    },
+    {
+      "control_id": "RC-003",
+      "description": "Battery cell in a vented case",
+      "option": "design",
+      "requirement_ids": [
+        "REQ-003",
+        "REQ-008"
+      ],
+      "implemented": "Y"
+    },
+    {
+      "control_id": "RC-004",
+      "description": "Charger current limit fuse",
+      "option": "protective",
+      "requirement_ids": [
+        "REQ-004"
+      ],
+      "implemented": "Y"
+    },
+    {
+      "control_id": "RC-005",
+      "description": "Second watchdog circuit cuts heater power",
+      "option": "design",
+      "requirement_ids": [
+        "REQ-005",
+        "REQ-011"
+      ],
+      "implemented": "Y"
+    },
+    {
+      "control_id": "RC-006",
+      "description": "Rounded case seam",
+      "option": "design",
+      "requirement_ids": [
+        "REQ-006"
+      ],
+      "implemented": "Y"
+    },
+    {
+      "control_id": "RC-007",
+      "description": "Auto-off timer after 2 h",
+      "option": "design",
+      "requirement_ids": [
+        "REQ-007"
+      ],
+      "implemented": "Y"
+    },
+    {
+      "control_id": "RC-008",
+      "description": "Fabric sleeve over the strap",
+      "option": "protective",
+      "requirement_ids": [],
+      "implemented": "Y"
+    },
+    {
+      "control_id": "RC-009",
+      "description": "Snap-fit button cap",
+      "option": "design",
+      "requirement_ids": [
+        "REQ-009"
+      ],
+      "implemented": "Y"
+    },
+    {
+      "control_id": "RC-010",
+      "description": "Instructions warn users with reduced skin feeling",
+      "option": "information",
+      "requirement_ids": [
+        "REQ-010"
+      ],
+      "implemented": "Y"
+    },
+    {
+      "control_id": "RC-011",
+      "description": "Inner heat shield",
+      "option": "protective",
+      "requirement_ids": [
+        "REQ-012"
+      ],
+      "implemented": "Y"
+    },
+    {
+      "control_id": "RC-012",
+      "description": "Double insulated charge cable",
+      "option": "design",
+      "requirement_ids": [
+        "REQ-013",
+        "REQ-014"
+      ],
+      "implemented": "Y"
+    },
+    {
+      "control_id": "RC-013",
+      "description": "Over-temperature alarm",
+      "option": "protective",
+      "requirement_ids": [
+        "REQ-015",
+        "REQ-016"
+      ],
+      "implemented": "Y"
+    },
+    {
+      "control_id": "RC-014",
+      "description": "Quick guide explains the modes",
+      "option": "information",
+      "requirement_ids": [
+        "REQ-017"
+      ],
+      "implemented": "Y"
+    }
+  ],
+  "requirements": [
+    {
+      "req_id": "REQ-001",
+      "text": "Surface temperature shall not exceed 44 C",
+      "test_ids": [
+        "TST-001"
+      ]
+    },
+    {
+      "req_id": "REQ-002",
+      "text": "Label shall show the 10 min warning",
+      "test_ids": [
+        "TST-002"
+      ]
+    },
+    {
+      "req_id": "REQ-003",
+      "text": "Battery case shall vent at overpressure",
+      "test_ids": [
+        "TST-003"
+      ]
+    },
+    {
+      "req_id": "REQ-004",
+      "text": "Charger current shall not exceed 1.0 A",
+      "test_ids": [
+        "TST-004"
+      ]
+    },
+    {
+      "req_id": "REQ-005",
+      "text": "Watchdog shall cut heater power within 2 s of a stuck output",
+      "test_ids": [
+        "TST-005"
+      ]
+    },
+    {
+      "req_id": "REQ-006",
+      "text": "Case seam radius shall be at least 0.5 mm",
+      "test_ids": [
+        "TST-006"
+      ]
+    },
+    {
+      "req_id": "REQ-007",
+      "text": "Heater shall turn off 2 h after the last button press",
+      "test_ids": [
+        "TST-007"
+      ]
+    },
+    {
+      "req_id": "REQ-008",
+      "text": "Battery cell shall pass 500 charge cycles",
+      "test_ids": [
+        "TST-008"
+      ]
+    },
+    {
+      "req_id": "REQ-009",
+      "text": "Button cap shall resist a 20 N pull",
+      "test_ids": [
+        "TST-009"
+      ]
+    },
+    {
+      "req_id": "REQ-010",
+      "text": "Instructions shall include the reduced skin feeling warning",
+      "test_ids": [
+        "TST-010"
+      ]
+    },
+    {
+      "req_id": "REQ-011",
+      "text": "Watchdog shall report a fault with a red light",
+      "test_ids": []
+    },
+    {
+      "req_id": "REQ-012",
+      "text": "Heat shield shall stay in place after a 1.2 m drop",
+      "test_ids": [
+        "TST-011",
+        "TST-012"
+      ]
+    },
+    {
+      "req_id": "REQ-013",
+      "text": "Cable shall pass the insulation check",
+      "test_ids": [
+        "TST-013"
+      ]
+    },
+    {
+      "req_id": "REQ-014",
+      "text": "Cable shall pass the bend test",
+      "test_ids": [
+        "TST-014"
+      ]
+    },
+    {
+      "req_id": "REQ-015",
+      "text": "Alarm shall sound at 46 C",
+      "test_ids": [
+        "TST-015"
+      ]
+    },
+    {
+      "req_id": "REQ-016",
+      "text": "Alarm shall be at least 60 dB at 1 m",
+      "test_ids": [
+        "TST-016",
+        "TST-017"
+      ]
+    },
+    {
+      "req_id": "REQ-017",
+      "text": "Quick guide shall show the mode table",
+      "test_ids": [
+        "TST-018"
+      ]
+    },
+    {
+      "req_id": "REQ-018",
+      "text": "Case color shall be gray",
+      "test_ids": [
+        "TST-020"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "test_id": "TST-001",
+      "title": "Surface temperature test",
+      "result": "pass",
+      "date": "2026-01-12",
+      "report_ref": "VR-DEMO-001"
+    },
+    {
+      "test_id": "TST-002",
+      "title": "Label review",
+      "result": "pass",
+      "date": "2026-01-12",
+      "report_ref": "VR-DEMO-002"
+    },
+    {
+      "test_id": "TST-003",
+      "title": "Vent pressure test",
+      "result": "pass",
+      "date": "2026-01-13",
+      "report_ref": "VR-DEMO-003"
+    },
+    {
+      "test_id": "TST-004",
+      "title": "Charger current test",
+      "result": "fail",
+      "date": "2026-01-13",
+      "report_ref": "VR-DEMO-004"
+    },
+    {
+      "test_id": "TST-005",
+      "title": "Watchdog fault injection",
+      "result": "not_run",
+      "date": "",
+      "report_ref": ""
+    },
+    {
+      "test_id": "TST-006",
+      "title": "Seam radius check",
+      "result": "pass",
+      "date": "2026-01-14",
+      "report_ref": "VR-DEMO-006"
+    },
+    {
+      "test_id": "TST-007",
+      "title": "Auto-off timer test",
+      "result": "pass",
+      "date": "2026-01-14",
+      "report_ref": "VR-DEMO-007"
+    },
+    {
+      "test_id": "TST-008",
+      "title": "Charge cycle test",
+      "result": "pass",
+      "date": "2026-01-15",
+      "report_ref": "VR-DEMO-008"
+    },
+    {
+      "test_id": "TST-009",
+      "title": "Button pull test",
+      "result": "pass",
+      "date": "2026-01-15",
+      "report_ref": "VR-DEMO-009"
+    },
+    {
+      "test_id": "TST-010",
+      "title": "Instructions review",
+      "result": "pass",
+      "date": "2026-01-16",
+      "report_ref": "VR-DEMO-010"
+    },
+    {
+      "test_id": "TST-011",
+      "title": "Drop test 1.2 m",
+      "result": "pass",
+      "date": "2026-01-16",
+      "report_ref": "VR-DEMO-011"
+    },
+    {
+      "test_id": "TST-012",
+      "title": "Heat shield inspection after drop",
+      "result": "pass",
+      "date": "",
+      "report_ref": "VR-DEMO-012"
+    },
+    {
+      "test_id": "TST-013",
+      "title": "Insulation check",
+      "result": "pass",
+      "date": "2026-01-19",
+      "report_ref": "VR-DEMO-013"
+    },
+    {
+      "test_id": "TST-014",
+      "title": "Cable bend test",
+      "result": "pass",
+      "date": "2026-01-19",
+      "report_ref": "VR-DEMO-014"
+    },
+    {
+      "test_id": "TST-015",
+      "title": "Alarm trip test",
+      "result": "pass",
+      "date": "2026-01-20",
+      "report_ref": "VR-DEMO-015"
+    },
+    {
+      "test_id": "TST-016",
+      "title": "Alarm sound level test",
+      "result": "pass",
+      "date": "2026-01-20",
+      "report_ref": "VR-DEMO-016"
+    },
+    {
+      "test_id": "TST-017",
+      "title": "Alarm sound level retest",
+      "result": "pass",
+      "date": "2026-01-21",
+      "report_ref": "VR-DEMO-017"
+    },
+    {
+      "test_id": "TST-018",
+      "title": "Quick guide review",
+      "result": "pass",
+      "date": "2026-01-21",
+      "report_ref": "VR-DEMO-018"
+    },
+    {
+      "test_id": "TST-019",
+      "title": "Strap color check",
+      "result": "pass",
+      "date": "2026-01-22",
+      "report_ref": "VR-DEMO-019"
+    },
+    {
+      "test_id": "TST-020",
+      "title": "Case color check",
+      "result": "pass",
+      "date": "2026-01-22",
+      "report_ref": "VR-DEMO-020"
+    }
+  ]
+}

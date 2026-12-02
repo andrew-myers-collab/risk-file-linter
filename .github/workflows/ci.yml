@@ -1,0 +1,47 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.12", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install
+        run: python --version
+      - name: Tests
+        run: python -m unittest discover -s tests -t .
+      - name: Demo
+        run: python -m rfl demo
+      - name: Lint sample, expect exit 1 (Linux)
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          mkdir -p ci-out
+          set +e
+          python -m rfl lint samples/demo-warmer --format json > ci-out/lint.json
+          code=$?
+          set -e
+          echo "exit code: $code"
+          test "$code" -eq 1
+      - name: Lint sample, expect exit 1 (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force ci-out | Out-Null
+          python -m rfl lint samples/demo-warmer --format json > ci-out/lint.json
+          $code = $LASTEXITCODE
+          Write-Output "exit code: $code"
+          if ($code -ne 1) { Write-Error "expected exit 1, got $code"; exit 1 }
+          exit 0

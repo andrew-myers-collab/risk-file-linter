@@ -1,0 +1,19 @@
+req_id,text,test_ids
+REQ-001,Surface temperature shall not exceed 44 C,TST-001
+REQ-002,Label shall show the 10 min warning,TST-002
+REQ-003,Battery case shall vent at overpressure,TST-003
+REQ-004,Charger current shall not exceed 1.0 A,TST-004
+REQ-005,Watchdog shall cut heater power within 2 s of a stuck output,TST-005
+REQ-006,Case seam radius shall be at least 0.5 mm,TST-006
+REQ-007,Heater shall turn off 2 h after the last button press,TST-007
+REQ-008,Battery cell shall pass 500 charge cycles,TST-008
+REQ-009,Button cap shall resist a 20 N pull,TST-009
+REQ-010,Instructions shall include the reduced skin feeling warning,TST-010
+REQ-011,Watchdog shall report a fault with a red light,
+REQ-012,Heat shield shall stay in place after a 1.2 m drop,TST-011; TST-012
+REQ-013,Cable shall pass the insulation check,TST-013
+REQ-014,Cable shall pass the bend test,TST-014
+REQ-015,Alarm shall sound at 46 C,TST-015
+REQ-016,Alarm shall be at least 60 dB at 1 m,TST-016;TST-017
+REQ-017,Quick guide shall show the mode table,TST-018
+REQ-018,Case color shall be gray,TST-020

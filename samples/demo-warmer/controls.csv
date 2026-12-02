@@ -1,0 +1,15 @@
+control_id,description,option,requirement_ids,implemented
+RC-001,Thermostat limits the surface to 44 C,design,REQ-001,Y
+RC-002,Label tells the user to move the warmer every 10 min,information,REQ-002,Y
+RC-003,Battery cell in a vented case,design,REQ-003;REQ-008,Y
+RC-004,Charger current limit fuse,protective,REQ-004,Y
+RC-005,Second watchdog circuit cuts heater power,design,REQ-005;REQ-011,Y
+RC-006,Rounded case seam,design,REQ-006,Y
+RC-007,Auto-off timer after 2 h,design,REQ-007,Y
+RC-008,Fabric sleeve over the strap,protective,,Y
+RC-009,Snap-fit button cap,design,REQ-009,Y
+RC-010,Instructions warn users with reduced skin feeling,information,REQ-010,Y
+RC-011,Inner heat shield,protective,REQ-012,Y
+RC-012,Double insulated charge cable,design,REQ-013;REQ-014,Y
+RC-013,Over-temperature alarm,protective,REQ-015;REQ-016,Y
+RC-014,Quick guide explains the modes,information,REQ-017,Y
